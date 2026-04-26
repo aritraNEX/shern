@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shern</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>Shern</h1>
+            <div class="search-bar">
+                <input type="text" id="searchInput" placeholder="Search Facebook">
+                <button id="searchBtn">Search</button>
+            </div>
+            <nav>
+                <a href="#" id="homeLink">Home</a>
+                <a href="#" id="profileLink">Profile</a>
+                <a href="#" id="friendsLink">Friends</a>
+                <a href="#" id="messagesLink">Messages</a>
+                <a href="#" id="notificationsLink">🔔</a>
+            </nav>
+            <div class="user-info">
+                <span id="currentUser">Not logged in</span>
+                <button id="loginBtn">Login</button>
+            </div>
+        </div>
+    </header>
+    <div class="main-content">
+        <aside class="sidebar">
+            <ul>
+                <li><a href="#" id="homeLink2">Home</a></li>
+                <li><a href="#" id="profileLink2">Profile</a></li>
+                <li><a href="#" id="friendsLink2">Friends</a></li>
+                <li><a href="#" id="messagesLink2">Messages</a></li>
+                <li><a href="#" id="groupsLink">Groups</a></li>
+                <li><a href="#" id="marketplaceLink">Marketplace</a></li>
+            </ul>
+        </aside>
+        <main class="feed-container">
+            <div id="storiesSection">
+                <h3>Stories</h3>
+                <div id="stories"></div>
+                <button id="addStoryBtn">Add Story</button>
+            </div>
+            <div id="homeSection">
+                <div class="post-form">
+                    <textarea id="postText" placeholder="What's on your mind?"></textarea>
+                    <button id="postBtn">Post</button>
+                </div>
+                <div id="feed"></div>
+            </div>
+            <div id="profileSection" style="display:none;">
+                <h2>Your Profile</h2>
+                <div id="userPosts"></div>
+            </div>
+            <div id="friendsSection" style="display:none;">
+                <h2>Friends</h2>
+                <div id="friendsList"></div>
+                <div class="friend-actions">
+                    <input type="text" id="addFriendInput" placeholder="Enter friend name">
+                    <button id="addFriendBtn">Add</button>
+                    <button id="findFriendBtn">Find</button>
+                </div>
+                <div id="friendSearchResults"></div>
+            </div>
+            <div id="messagesSection" style="display:none;">
+                <h2>Messages</h2>
+                <div id="chatList"></div>
+                <div id="chatWindow" style="display:none;">
+                    <h3 id="chatWith"></h3>
+                    <div id="chatMessages"></div>
+                    <input type="text" id="messageInput" placeholder="Type a message...">
+                    <button id="sendMessageBtn">Send</button>
+                </div>
+            </div>
+            <div id="notificationsSection" style="display:none;">
+                <h2>Notifications</h2>
+                <div id="notificationsList"></div>
+            </div>
+            <div id="groupsSection" style="display:none;">
+                <h2>Groups</h2>
+                <div id="groupsList"></div>
+                <input type="text" id="createGroupInput" placeholder="Group name">
+                <button id="createGroupBtn">Create Group</button>
+            </div>
+            <div id="groupViewSection" style="display:none;">
+                <h2 id="groupViewTitle"></h2>
+                <div id="groupMembers"></div>
+                <div id="groupPosts"></div>
+                <textarea id="groupPostInput" placeholder="Post in this group..."></textarea>
+                <button id="postInGroupBtn">Post</button>
+                <button id="backToGroupsBtn">Back to Groups</button>
+            </div>
+            <div id="searchResults" style="display:none;">
+                <h2>Search Results</h2>
+                <div id="searchPosts"></div>
+                <div id="searchUsers"></div>
+            </div>
+        </main>
+        <aside class="right-sidebar">
+            <h3>Contacts</h3>
+            <div id="onlineFriends"></div>
+            <h3>Sponsored</h3>
+            <p>Ads would go here.</p>
+        </aside>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
